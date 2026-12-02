@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tanisha Gandhi</title>
+<meta name="description" content="Tanisha Gandhi. Applied research on the distance between what a system prescribes and what actually happens. Electricity markets, facet theory, South Asia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff;
+  --sand:#faf8f3;
+  --ink:#17171c;
+  --muted:#54545e;
+  --soft:#85858e;
+  --rule:#e4e0d6;
+  --accent:#3f3a94;
+  --accent-wash:#ecebf7;
+  --mark:#8a6a2f;
+  --serif:'Crimson Pro',Georgia,serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none;transition:color .15s}
+a:hover{color:var(--ink);text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+img{max-width:100%}
+
+nav{background:var(--paper);border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:100;padding-top:env(safe-area-inset-top,0px)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:16px 36px;display:flex;justify-content:space-between;align-items:baseline;gap:22px;flex-wrap:wrap}
+.nav-name{font-size:15px;font-weight:600;letter-spacing:-.01em}
+.nav-links{display:flex;gap:24px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);font-size:14px;font-weight:500}
+.nav-links a:hover{color:var(--accent);text-decoration:none}
+
+.wrap{max-width:1120px;margin:0 auto;padding:54px 36px 88px}
+.main-row{display:grid;grid-template-columns:270px 1fr;gap:62px;align-items:start}
+
+.photo-col{position:sticky;top:106px}
+.photo{width:150px;height:150px;object-fit:cover;object-position:50% 16%;border-radius:50%;display:block;margin-bottom:20px}
+.name{font-size:25px;font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-bottom:9px}
+.role-line{font-size:14.5px;color:var(--muted);line-height:1.5}
+.role-line span{display:block}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.tag{font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-wash);padding:4px 9px;border-radius:3px}
+.links{display:flex;flex-direction:column;gap:7px;font-size:13.5px;padding-top:15px;border-top:1px solid var(--rule)}
+.links a{color:var(--muted);font-weight:500}
+.links a:hover{color:var(--accent);text-decoration:none}
+.links .grp{margin-top:12px;padding-top:12px;border-top:1px solid var(--rule);line-height:2}
+
+section{margin-bottom:76px;scroll-margin-top:86px}
+h2{font-size:15px;font-weight:700;letter-spacing:.02em;color:var(--ink);padding-bottom:9px;border-bottom:2px solid var(--ink);margin-bottom:0}
+.sec-note{font-family:var(--sans);font-size:13.5px;color:var(--soft);margin:10px 0 2px;max-width:62ch;line-height:1.55}
+h3{font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.28;letter-spacing:-.005em;margin-bottom:6px}
+p{font-family:var(--serif);font-size:18.5px;line-height:1.66;margin-bottom:16px;max-width:68ch}
+p.byline{font-family:var(--sans);font-size:14px;color:var(--muted);font-weight:500;margin-bottom:3px}
+p.meta{font-family:var(--sans);font-size:13px;color:var(--soft);line-height:1.55;margin-bottom:15px;padding-bottom:13px;border-bottom:1px solid var(--rule);max-width:62ch}
+p.links-row{font-family:var(--sans);font-size:14px;margin-bottom:0}
+
+.standfirst{font-family:var(--serif);font-size:30px;line-height:1.32;margin-bottom:20px;max-width:24ch;font-weight:500;letter-spacing:-.01em}
+.lede{font-size:19.5px;line-height:1.62;color:var(--muted);max-width:60ch}
+
+.hero-fig{margin:30px 0 10px;max-width:760px}
+.hero-fig img{display:block;width:100%;border:1px solid var(--rule)}
+.hero-fig figcaption{font-family:var(--sans);font-size:13px;color:var(--soft);line-height:1.6;margin-top:11px;max-width:62ch}
+
+.entry{padding:32px 0 28px;border-bottom:1px solid var(--rule)}
+.entry:last-of-type{border-bottom:none;padding-bottom:4px}
+.entry p:last-child{margin-bottom:0}
+.when{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mark);margin-bottom:7px}
+
+.status{font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--ink);margin:30px 0 2px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.pub{padding:16px 0;border-bottom:1px solid var(--rule)}
+.pub:last-of-type{border-bottom:none}
+.pub h3{font-size:20px;margin-bottom:4px}
+.pub p{font-size:17px;margin-bottom:0}
+.pub p.meta{border-bottom:none;padding-bottom:0;margin-bottom:8px}
+
+.phase{margin-bottom:34px;padding-left:20px;border-left:2px solid var(--rule)}
+.phase-label{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mark);margin-bottom:7px}
+
+.job{display:grid;grid-template-columns:155px 1fr;gap:30px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.job:last-of-type{border-bottom:none}
+.job-when{font-family:var(--sans);font-size:13px;color:var(--soft);line-height:1.5;padding-top:4px}
+.job-when span{display:block}
+.job h3{font-size:19px;margin-bottom:2px}
+.job .org{font-family:var(--sans);font-size:14px;color:var(--muted);font-weight:500;margin-bottom:9px}
+.job p{font-size:17px;line-height:1.6}
+
+footer{border-top:1px solid var(--rule);padding:24px 36px calc(24px + env(safe-area-inset-bottom,0px));max-width:1120px;margin:0 auto;font-family:var(--sans);font-size:13.5px;color:var(--soft);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .wrap{padding:34px 22px 62px}
+  .main-row{grid-template-columns:1fr;gap:36px}
+  .photo-col{position:static}
+  .photo{width:120px;height:120px}
+  .job{grid-template-columns:1fr;gap:6px}
+  p{font-size:17.5px}
+  .standfirst{font-size:24px;max-width:none}
+  .lede{font-size:18px}
+  .nav-inner{padding:13px 22px}
+  footer{padding-left:22px;padding-right:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <span class="nav-name">Tanisha Gandhi</span>
+    <div class="nav-links">
+      <a href="#research">Research</a>
+      <a href="#writing">Writing</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#field">Field</a>
+      <a href="#cv">CV</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+<div class="main-row">
+
+  <aside class="photo-col">
+    <img class="photo" src="tanisha_photo.png" alt="Tanisha Gandhi">
+    <div class="name">Tanisha Gandhi</div>
+    <div class="role-line">
+      <span>MS Business Analytics</span>
+      <span>Babson College, 2024</span>
+    </div>
+    <div class="tags">
+      <span class="tag">Electricity markets</span>
+      <span class="tag">R</span>
+      <span class="tag">Python</span>
+      <span class="tag">SQL</span>
+      <span class="tag">Facet theory</span>
+    </div>
+    <div class="links">
+      <a href="mailto:tgandhi1@babson.edu">tgandhi1@babson.edu</a>
+      <a href="mailto:gandhitanisha36@gmail.com">gandhitanisha36@gmail.com</a>
+      <div class="grp">
+        <a href="https://github.com/tgandhi1-gif">GitHub</a><br>
+        <a href="https://www.linkedin.com/in/tanishagandhi/">LinkedIn</a><br>
+        <a href="https://orcid.org/ORCID-ID-HERE">ORCID</a>
+      </div>
+      <div class="grp">
+        <a href="Gandhi_Tanisha_Research_CV.pdf">Research CV</a><br>
+        <a href="Gandhi_Tanisha_CV.pdf">Professional CV</a>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+
+  <section id="top" style="margin-bottom:62px">
+    <p class="standfirst">I study the distance between what a system prescribes and what actually happens inside it.</p>
+    <p class="lede">In India's day ahead electricity market, the regulatory price ceiling has never once been reached between ten in the morning and half past four in the afternoon. Not on a single day in three years. Then the sun sets, and within an hour the price is pinned against it on two days out of three.</p>
+
+    <figure class="hero-fig">
+      <img src="ceiling_by_block.png" alt="Share of days each 15 minute block cleared at the Rs 10 per kWh ceiling, by year. Zero across the midday solar window in every year, rising steeply after sunset.">
+      <figcaption>Share of days each fifteen minute block cleared at the ceiling, 2024 to 2026. Built from 92,736 blocks across 966 days of exchange data I assembled and published. <a href="https://github.com/tgandhi1-gif/india-dam-price-ceiling">Dataset and analysis</a></figcaption>
+    </figure>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <p class="sec-note">Projects where I set the question, built or assembled the data, and ran the analysis.</p>
+
+    <div class="entry">
+      <div class="when">2026 · ongoing</div>
+      <h3>When Does the Price Ceiling Bind? Block Level Evidence from India's Day Ahead Electricity Market</h3>
+      <p class="byline">Tanisha Gandhi · Independent</p>
+      <p class="meta">92,736 fifteen minute clearing prices across 966 continuous days, April 2024 to November 2026 · Dataset, code and full write up public</p>
+
+      <p>No continuous public panel of this market existed, because the exchange caps each export at thirty one days. I built one across thirty two downloads and asked how often the ten rupee ceiling actually binds, and when. Capping rose from roughly ten percent of blocks in 2024 to above sixty percent in September 2026; the binding is confined entirely to the hours after sunset; the spread between midday and evening power widened forty one percent over thirty two months; and in capped blocks close to thirty gigawatts of demand went unserved at that price. Before publishing I ruled out three alternative explanations, including a market reform scheduled during the window that never took effect.</p>
+
+      <p class="links-row"><a href="https://github.com/tgandhi1-gif/india-dam-price-ceiling">Dataset, notebook and write up on GitHub</a></p>
+    </div>
+
+    <div class="entry">
+      <div class="when">2026 · in development as an article</div>
+      <h3>Terminology of Bladder Failure: A Working Glossary Structured by the Declarative Mapping Sentence</h3>
+      <p class="byline">Tanisha Gandhi · For Prof. Paul M. W. Hackett, Emerson College</p>
+      <p class="meta">Documentary content analysis · 26 sources coded across 5 institutional categories · Draft available on request</p>
+
+      <p>The same patient can be described as having an underactive bladder, detrusor underactivity, an atonic bladder, or chronic non obstructive urinary retention, depending on which specialty is describing them. I designed the search protocol, set inclusion criteria, and coded every source against the mapping sentence so the substantive differences between terms became visible. The analysis surfaced three absences I reported as findings rather than failed searches: no standalone NHS UK page for the condition under any name, no patient leaflet from the relevant British professional body, and no English language coverage from the primary South Korean health authority.</p>
+    </div>
+
+    <div class="entry">
+      <div class="when">Feb 2027 · accepted</div>
+      <h3>Ruins, Memory, and Living Use: A Declarative Mapping Sentence Case Study of Malmesbury Abbey</h3>
+      <p class="byline">Tanisha Gandhi and Prof. Paul M. W. Hackett</p>
+      <p class="meta">Royal Anthropological Institute workshop, RUINS, Art and Anthropology · 50 Fitzroy Street, London · 9 and 10 February 2027 · Abstract available on request</p>
+
+      <p>A thousand year old abbey that is simultaneously a historic ruin, an active place of worship, and an ordinary part of civic life. We use the mapping sentence to separate those roles rather than letting them collapse into an undifferentiated notion of cultural significance. The interest for me is independent validation: the same framework that makes a hospital conversation legible, tested against a domain with no overlap in subject matter.</p>
+    </div>
+
+    <div class="entry">
+      <div class="when">2024 · complete</div>
+      <h3>Restriction of Range in Managerial Performance Ratings</h3>
+      <p class="byline">Tanisha Gandhi · Independent analysis for an assessment firm, no academic supervision</p>
+      <p class="meta">N = 42 managers across 9 competency dimensions · Pearson correlation, independent samples t test, Cohen's d</p>
+
+      <p>The managing director suspected a restriction of range problem: strong leaders cluster near the top of any rating scale, which erases the variation a correlation needs. I confirmed it, and the plain correlation between assessment score and supervisor rating came out flat and not significant. Rather than stopping there I disaggregated to the individual competency level, where one dimension showed a significant relationship that held despite the restriction present everywhere else, and one moved in the opposite direction. I also reported a large but underpowered effect honestly rather than overstating it. A null result at the aggregate is not the same as a null finding.</p>
+    </div>
+  </section>
+
+  <section id="writing">
+    <h2>Writing and publications</h2>
+    <p class="sec-note">Grouped by status, with my authorship position stated.</p>
+
+    <div class="status">Forthcoming</div>
+    <div class="pub">
+      <h3>Applying the Declarative Mapping Sentence Method to Cross Cultural Healthcare Communication</h3>
+      <p class="byline">Tanisha Gandhi · Sole authored invited chapter</p>
+      <p class="meta">Routledge edited volume on Declarative Mapping Sentence research, ed. Paul M. W. Hackett · 7 sections, approximately 6,000 words</p>
+      <p>A four facet structure applied across India, Japan and the United States, distinguishing healthcare setting, type of interaction, cultural norm, and the clinician's response. I revised the facet structure once mid draft after an early version collapsed two distinct variables into one, a correction documented in the chapter rather than hidden.</p>
+    </div>
+
+    <div class="status">Presented</div>
+    <div class="pub">
+      <h3>Unseen and Unserved: Non Neurogenic Bladder Failure, Catheter Access and Human Security in Africa</h3>
+      <p class="byline">Tanisha Gandhi (first author) and Prof. Paul M. W. Hackett</p>
+      <p class="meta">Peacebuilding and governance conference, University of Cape Coast, Ghana · December 2026 · Presented solo</p>
+      <p>A condition that is under named is also under counted, and what is not counted does not reach health system planning. The paper traces that chain through to catheter access as a question of human security.</p>
+    </div>
+
+    <div class="status">In preparation</div>
+    <div class="pub">
+      <h3>What Is Not Named Is Not Counted</h3>
+      <p class="byline">Tanisha Gandhi (first author) · Prof. Paul M. W. Hackett (corresponding author)</p>
+      <p class="meta">Short report for the African Journal of Ageing Studies, Centre for Ageing Studies, University of Ghana</p>
+    </div>
+    <div class="pub">
+      <h3>Unnamed and Unseen</h3>
+      <p class="byline">Co editor, with Prof. Paul M. W. Hackett</p>
+      <p class="meta">Proposed edited collection on bladder conditions, naming and recognition</p>
+    </div>
+
+    <div class="status">Other contributions</div>
+    <div class="pub">
+      <h3>When Marketplaces Fail</h3>
+      <p class="byline">Cross, S. N. N. and Ekpo, A. E. · Research assistant</p>
+      <p class="meta">Journal of the Academy of Marketing Science, 2026</p>
+      <p>Analysed over a hundred behavioural science and marketplace inclusion papers in Excel and NVivo, and built the models visualising findings from 107 consumer narratives and 13 depth interviews.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+
+    <p>I grew up in India, spent three years in the United States completing an MS in Business Analytics at Babson College, and now work in Tokyo as a Process Improvement and Automation Analyst at Kenja KK. I came to my research question through operational work rather than through a model. A forecast recommends one quantity and a planner orders another. A regulator sets a price ceiling and the market reaches it only after sunset. Four clinical specialties describe one condition and give it four different names. In each case the formal rule and the lived practice have come apart, and the gap is measurable if you go and measure it.</p>
+
+    <div class="phase">
+      <div class="phase-label">Now</div>
+      <p>Building and publishing the Indian day ahead market panel described above, and working with Prof. Paul M. W. Hackett of Emerson College on the Declarative Mapping Sentence, a facet theoretic method for constructing precise, testable definitions of complex phenomena. Six strands are live across healthcare communication, terminology, and heritage.</p>
+    </div>
+
+    <div class="phase">
+      <div class="phase-label">Before</div>
+      <p>Bachelor of Commerce at the University of Delhi between 2020 and 2023, working at Bosch Group in Delhi during the second half of it on S&amp;OP demand forecasting. Moved to Boston in 2023 for my MS, served as a research assistant at Babson on a study later published in the Journal of the Academy of Marketing Science, and held analyst roles across energy, assessment and water infrastructure. After graduating, Operations Analyst at Public Grid in Boston on the commercial side of electricity and gas supply.</p>
+    </div>
+
+    <div class="phase">
+      <div class="phase-label">Next</div>
+      <p>Applying to predoctoral research positions and PhD programmes, with my strongest interest in energy and environmental economics in low and middle income countries. The questions I return to concern price formation under regulatory constraint, how tariff and market design shape what people actually consume, and what happens to reliability and investment when a cap binds. I am equally drawn to field based empirical work and willing to travel for it. If you work in this area, I would be glad to hear from you.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sec-note">Commercial roles. The energy work is where the research questions came from.</p>
+
+    <div class="job">
+      <div class="job-when"><span>Apr 2026 to present</span><span>Tokyo, Japan</span></div>
+      <div>
+        <h3>Process Improvement and Automation Analyst</h3>
+        <div class="org">Kenja KK</div>
+        <p>Designed the company's first automated QA pipeline in week one, capturing bugs during testing, matching them against requirements I authored, and reporting every fifteen minutes. Built a product line end to end for our client Robert Walters Japan, from proof of concept through to production. Currently coordinating a thirty initiative automation blueprint across four departments, and serve as the CEO's daily point of contact on investor facing financial reporting.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-when"><span>May 2025 to Aug 2025</span><span>Boston, United States</span></div>
+      <div>
+        <h3>Operations Analyst</h3>
+        <div class="org">Public Grid</div>
+        <p>Worked with the COO on the account side, managing utility relationships across the Eastern United States with National Grid and Eversource, handling enrolment onboarding and utility agreement structuring. Built Python demand forecasting models for utility deals, improving projection accuracy by twenty five percent, and ran customer cohort analysis that grew unit counts among existing accounts. This is where I stopped seeing a utility as an abstraction and started seeing it as a set of contracts, tariffs and regulatory constraints.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-when"><span>2024 to 2026</span><span>Commercial energy work</span></div>
+      <div>
+        <h3>Energy analytics pipelines in R</h3>
+        <div class="org">Measurement and verification, tariff simulation, allocation</div>
+        <p>An automated measurement and verification engine following IPMVP, ingesting fifteen minute interval meter data alongside weather telemetry, fitting weather normalised baselines on degree days and reporting savings with cvRMSE and confidence intervals so a client can audit rather than accept the claim. A tariff simulation engine running a customer's full annual load profile against dozens of competing time of use structures. Constrained optimisation allocating community solar credits across subscribers, and a fault detection pipeline separating genuine equipment degradation from normal thermal cycling.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-when"><span>Jun 2024 to Aug 2024</span><span>Boston, United States</span></div>
+      <div>
+        <h3>Business Marketing Analyst Intern</h3>
+        <div class="org">Cool Green Power</div>
+        <p>Led Albany market expansion by analysing building level energy consumption data in Python, and mapped how a signed deal travelled from sales through operations to finance. That mapping recovered roughly thirty thousand dollars in invoices billed to nobody, because each team assumed another had it. A client who kept not signing taught the other lesson: we rebuilt their return on investment case from fifteen pages to a single interactive page they could work through in twenty seconds, and then they signed.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-when"><span>Sep 2024 to Dec 2024</span><span>Boston, United States</span></div>
+      <div>
+        <h3>Research Assistant and Graduate Assistant</h3>
+        <div class="org">Babson College</div>
+        <p>Research assistant on the marketplace inclusion study described under Writing. Also taught Python and R to students and delivered selected lectures in strategy and entrepreneurship.</p>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-when"><span>May 2021 to May 2023</span><span>Delhi, India</span></div>
+      <div>
+        <h3>Supply Chain Project Manager</h3>
+        <div class="org">Bosch Group</div>
+        <p>My first exposure to operational decisions made at scale. Managed S&amp;OP demand forecasting across four power tool lines using Prophet, reducing overstocking by ten percent, and identified high velocity SKUs through granular sales pattern analysis. What taught me most was watching how planners actually used, or quietly ignored, the systems given to them. That gap is what I have been studying ever since.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="field">
+    <h2>Field and teaching</h2>
+    <p class="sec-note">Programme delivery in low resource settings, and teaching.</p>
+
+    <div class="entry">
+      <div class="when">2020 to 2023 · Delhi</div>
+      <h3>Menstrual health education programme</h3>
+      <p class="byline">Vice President, university women's society</p>
+      <p>I built the programme from nothing, designed the curriculum, trained the volunteer team, and delivered sessions to over a hundred women and girls across low income and peri urban settlements around Delhi. What I learned was mostly about delivery. Sessions had to be scheduled around when women were genuinely free, the language had to be one that could be spoken aloud where the subject carried stigma, and access depended on people the community already trusted. I also learned to be sceptical of my own results, because a session that goes well on the day tells you very little about what changed a month later.</p>
+    </div>
+
+    <div class="entry">
+      <div class="when">2021 to 2023</div>
+      <h3>International placement coordination and teaching</h3>
+      <p class="byline">AIESEC, Department of International Relations</p>
+      <p>Coordinated the placement of eighteen international teachers into India, handling visas, compliance documentation and multi country logistics. I have also taught English to international learners in Eskisehir, Turkey, and spoken on women's education and rights to an audience of over three hundred in Ankara.</p>
+    </div>
+  </section>
+
+  <section id="cv">
+    <h2>CV and contact</h2>
+    <p>Research CV and professional CV are both available as PDFs. Drafts and abstracts for unpublished work are available on request. The clearest route to me is email.</p>
+    <p class="links-row" style="line-height:2">
+      <a href="Gandhi_Tanisha_Research_CV.pdf">Research CV (PDF)</a><br>
+      <a href="Gandhi_Tanisha_CV.pdf">Professional CV (PDF)</a><br>
+      <a href="mailto:tgandhi1@babson.edu">tgandhi1@babson.edu</a><br>
+      <a href="mailto:gandhitanisha36@gmail.com">gandhitanisha36@gmail.com</a>
+    </p>
+    <p style="margin-top:18px">Languages: English, Hindi. Open to relocation, and willing to travel for field work.</p>
+  </section>
+
+  </main>
+</div>
+</div>
+
+<footer>
+  <span>Tanisha Gandhi</span>
+  <span>Last updated December 2026</span>
+</footer>
+
+</body>
+</html>
